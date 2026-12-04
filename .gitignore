@@ -1,0 +1,12 @@
+# Secretos y datos locales: nunca subirlos
+python/.env
+python/data/yaku.db
+
+# Generado por Node / Netlify
+node_modules/
+publicar/
+.netlify/
+
+__pycache__/
+venv/
+.venv/

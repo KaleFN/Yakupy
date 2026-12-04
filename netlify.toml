@@ -1,0 +1,14 @@
+# Configuración de Netlify para Yaku.
+# La página se publica igual que con Live Server, y el ranking de
+# Busca gotas se guarda para siempre con netlify/functions/ranking.mjs.
+
+[build]
+  command = "node construir_sitio.mjs"
+  publish = "publicar"
+  functions = "netlify/functions"
+
+# La dirección principal (https://tu-sitio.netlify.app/) muestra html/index.html
+[[redirects]]
+  from = "/"
+  to = "/html/index.html"
+  status = 200
